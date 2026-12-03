@@ -258,5 +258,5 @@ These variables are set automatically by the Blueprint, so you don't need to add
 
 ## Author
 
-**Khizar Hayat**, BS Software Engineering, Riphah International University
+**Khizar Hayat**, BS Software Engineering, Riphah International University  
 LinkedIn: [linkedin.com/in/khizar-hayat-dev](https://www.linkedin.com/in/khizar-hayat-dev)
